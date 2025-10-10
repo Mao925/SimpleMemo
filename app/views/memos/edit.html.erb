@@ -1,0 +1,15 @@
+<% content_for :title, "Editing memo" %>
+
+<h1>Editing memo</h1>
+
+<%= render "form", memo: @memo %>
+
+<br>
+
+<div>
+  <button>
+  <%= link_to "Show this memo", @memo %> </button>
+  <button>
+  <%= link_to "Back to memos", memos_path %>
+  </button>
+</div>

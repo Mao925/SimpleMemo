@@ -1,0 +1,23 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Memos" %>
+
+<h1>Memos</h1>
+
+<div id="memos">
+  <% @memos.each do |memo| %>
+    <div id="<%= dom_id memo %>">
+      <p>
+        <strong>Content:</strong>
+        <%= truncate(memo.content.to_s, length: 20, omission: '...') %>
+      </p>
+    </div>
+    <button>
+      <%= link_to "Show this memo", memo %>
+    </button>
+  <% end %>
+</div>
+
+<button>
+<%= link_to "New memo", new_memo_path %>
+</button>
