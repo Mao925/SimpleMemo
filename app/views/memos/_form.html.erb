@@ -1,4 +1,4 @@
-<%= form_with(model: memo) do |form| %>
+<%= form_with(model: memo, html: { class: "memo-form" }) do |form| %>
   <% if memo.errors.any? %>
     <div style="color: red">
       <h2><%= pluralize(memo.errors.count, "error") %> prohibited this memo from being saved:</h2>
@@ -13,7 +13,7 @@
 
   <div>
     <%= form.label :content, style: "display: block" %>
-    <%= form.textarea :content %>
+    <%= form.text_area :content, class: "memo-textarea" %>
   </div>
 
   <div>

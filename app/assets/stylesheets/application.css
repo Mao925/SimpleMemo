@@ -15,3 +15,27 @@ body {
   margin: 0 auto; /* 水平中央寄せ */
   padding: 24px 16px; /* 余白はお好みで */
 }
+
+/* 追加するCSS */
+.memo-form {
+  border: 1px solid #e5e7eb; /* 薄いグレーの枠線 */
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+.memo-textarea {
+  width: 100%;
+  min-height: 160px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 12px;
+  outline: none;
+  line-height: 1.5;
+}
+
+/* フォーカス時の見た目改善（任意） */
+.memo-textarea:focus {
+  border-color: #60a5fa; /* 青系 */
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+}
